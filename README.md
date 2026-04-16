@@ -175,7 +175,6 @@ Evaluates whether the email stays within length limits.
 ## 👤 Author
 
 Manoj Prasad
-MCA Graduate (2023)
-AI Engineer Candidate
+GitHub: https://github.com/Manoj528447
 
 ---
