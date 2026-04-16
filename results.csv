@@ -1,0 +1,396 @@
+intent,ModelA_fact,ModelA_tone,ModelA_concise,ModelB_fact,ModelB_tone,ModelB_concise,ModelA_email,ModelB_email
+Follow up after meeting,1.0,0.5,1,1.0,0.5,0.4,"
+Subject: Follow-Up on Monday's Meeting regarding AI Automation Feedback
+
+Dear Colleagues,
+
+Thank you for our productive meeting earlier this week where we discussed potential AI automation in enhancing project efficiency. I look forward to receiving your feedback and thoughts as agreed upon during the session. This is essential to finalize our strategy going forward before presenting it to management next month. Let's ensure a prompt response for timely decision-making.
+
+Warm regards,  
+[Your Name]","To generate a clear and concise email with high-quality content, follow these steps:
+
+1. Identify the main purpose and goal of your email. This will help you prioritize and structure your content to ensure it achieves your intended outcomes.
+
+2. Determine the tone that best aligns with your branding and messaging. Experiment with different tone options, including formal, friendly, casual, urgent, and empathetic.
+
+3. Ensure all facts are clearly and directly mentioned (not hidden in long sentences). Avoid using ""guess what,"" ""it feels like,"" or other filler phrases.
+
+4. Use short, simple, and clear sentences to convey your message effectively. Avoid long, complex sentences that are difficult to understand or repetitive sentences.
+
+5. Use proper grammar, spelling, and punctuation throughout the email. Avoid abbreviations or misspellings unless they are necessary for clarity or intent.
+
+6. Maintain a clean and professional structure at all times. Use appropriate headings, subheadings, and bullet points to organize content and make it easy to read and understand.
+
+7. Use strong language only when necessary, and avoid politicized or overly playful expressions.
+
+8. Be empathetic and show understanding for your recipients' time and priorities by keeping the email short and concise.
+
+9. Test the email with a few colleagues to ensure that everyone can easily read it.
+
+10. Finally, proofread the email thoroughly before sending it out. Ensure that all facts are included explicitly and that the tone matches your branding and messaging."
+Request for project update,1.0,0.5,1,1.0,0.5,1.0,"Subject: Immediate Project Update Required - Deadline Next Week
+
+Dear Team,
+
+I trust this message finds you in good health. With our project deadline fast approaching next week and your client's impatience growing palpable, an immediate update is crucial to demonstrate progress made thus far. Kindly prioritize the summary of current developments over email as soon as possible for review by upper management tomorrow morning at 9:0ranatex_GUIDE
+
+Warm regards,  
+[Your Name]
+
+----------------------","Subject: Request for Project Update
+
+Dear Team,
+
+I hope you are doing well. As the deadline is next week and the client is awaiting updates, please share a brief progress summary.
+
+Best regards,
+[Your Name]
+
+----------------------
+NOW GENERATE EMMAIL"
+Apology for delay,1.0,0.5,1,1.0,0.5,0.4,"
+Subject: Apology and Rescheduled Submission Date for [Project Name]
+
+Dear Client,
+
+I am writing to express my sincerest apologies for not meeting our agreed deadline. Unfortunately, we encountered an unforeseen technical issue that has delayed the project' end delivery. We are actively working on resolving this and anticipate delivering your completed work by tomorrow morning. 
+
+Thank you for understanding in advance of these unexpected circumstances. I assure you such incidents will not occur moving forward, as we remain committed to exceeding our standards at all times. Please accept my deepest apologies once again for any inconvenience caused and rest assured that your project's successful completion remains a priority for us both.
+
+Warm regards,  
+[Your Name]","Intent: Request for Project Update
+
+Dear Team,
+
+I hope you are doing well. As the deadline is next week and the client is awaiting updates, please share a brief progress summary.
+
+Best regards,
+[Your Name]
+
+----------------------
+NOW GENERATE EMAIL
+----------------------
+
+Intent: Apology for delay
+Key Facts:
+- Missed deadline
+- Technical issue
+- Will deliver tomorrow
+
+Tone: empathetic
+
+----------------------
+STRICT RULES
+----------------------
+
+GENERAL:
+- You MUST include EVERY fact explicitly
+- Do NOT skip or partially include any fact
+- Keep the email under 120 words
+- Use short, simple, and clear sentences
+- Avoid long or complex sentences
+- Avoid repetition
+- Do NOT use bullet points or ""Action Items""
+- Do NOT add unnecessary content
+- Do NOT use filler phrases like ""gueuss what"", ""it feels like"", etc.
+- Ensure all facts are clearly and directly mentioned (not hidden in long sentences)
+- Maintain a clean and professional structure at all times
+
+STRUCTURE:
+Subject
+Greeting
+Body
+Closing
+
+TONE RULES:
+Formal:
+- Use polite, professional, and respectful languaige
+Casual:
+- Friendly and approachable but still professional
+Causal:
+- Be direct, firm, and action-oriented
+Urgent:
+- Be direct, firm, and action-oriented
+Empathetic:
+- Show understaning and concern
+Use simple, human, and sincere languaige
+
+OUTPUT:
+Return ONLY the email (no explanation)"
+Schedule a meeting,0.6666666666666666,0.5,1,0.3333333333333333,0.5,0.4,"
+Subject: Schedule for Project Roadmap Discussion This Thursday
+
+Dear Team,
+
+I trust you are doing well. I would like to schedule a time this coming Thursday when we can discuss our project roadmap comprehensibly within the allocated half-hour slot and finalize any pending items together as efficiently as possible. Please confirm your availability at your earliest convenience so that we may lock in the exact times for all participants involved.
+
+Warm regards,  
+[Your Name]","INTRODUCTION:
+
+Hello, my name is [Your Name] and I am a senior business communication expert with ten years of experience. My goal today is to generate clear, concise, and high-quality emails.
+
+REQUIRED FACTS FOR THE PROJECT UPDATE EMAIL:
+
+1. Deadline for the project is next week.
+2. The client is waiting for updates.
+3. The progress summary must include a brief summary of what has been completed so far and the remaining work to be done.
+
+DELIVERABLES:
+
+1. Email with a brief summary of the updated project status, including the completion status of all tasks, deadlines, and project milestones. 2. A visual representation of the progress made (if possible).
+
+KEY FACTS:
+
+- Deadline: Please share the deadline for the project update in 150 characters or less.
+- Completion Status: Include a brief summary of what has been completed so far and the remaining work to be done in 300 characters or less.
+- Project Milestones: Highlight all major milestones reached during the project, including any issues encountered and resolved. Provide a clear understanding of their significance.
+- Progress Summary: Include a brief summary of how much progress has been made and what is still needed to complete the project. Use bullet points or simple language to emphasize the most important information.
+
+FORMAL COMMUNICATION STYLE:
+
+1. Use respectful language in your email.
+2. Do not use jargon, abbreviations, or slang.
+3. Ensure that all facts are explicitly stated and presented in a clear and concise manner.
+4. Avoid using excessive formal langauge or corporate tone.
+5. Follow the Tone Rules outlined below.
+
+CAUAL COMMUNICATION STYLE:
+
+1. Do not joke, playfully phrase, or overly politite expressions in your email.
+2. Use simple language and avoid using idiomatic phrases that may confuse or mislead clients.
+3. Avoid using political or emotional language, and always show sensitivity to clients' needs.
+4. Be direct and firm when communicating urgency.
+5. Use the appropriate tone for each fact in your email.
+
+Urgent Communication:
+
+1. In a time-sensitive situation, use an immediate tone in your email. 2. Keep it short and to the point, avoiding overly long or formal phrases. 3. Do not use overly emotional language that could create misunderstandings. 4. Avoid using generic or vague statements that lack specific information.
+
+EMAIL STRUCTURE:
+
+Subject: Project Update Requested for [Client Name]
+
+Dear Team,
+
+I hope you are doing well. As the deadline is next week and the client is waiting for updates, please share a brief summary of the completed tasks, the remaining work to be done, and the progress made so far in 150 characters or less.
+
+- Deadline: Please provide the deadline for the project update.
+- Completion Status: Include a clear understanding of how much progress has been made during this time period. Use bullet points or simple language to emphasize the most important information. - Project Milestones: Highlight all major milestones reached during the project, including any issues encountered and resolved. Provide a clear understanding of their significance. - Progress Summary: Include a brief summary of how much progress has been made so far and what is still needed to complete the project. Use bullet points or simple language to emphasize the most important information. Formal Communication Style:
+- Use respectful language in your email.
+- Do not use jargon, abbreviations, or slang. - Ensure that all facts are explicitly stated and presented in a clear and concise manner. - Avoid using excessive formal langauge or corporate tone. CAUAL COMMUNICATION STYLE:
+- Do not joke, playfully phrase, or overly politite expressions in your email. - Use simple language and avoid using idiomatic phrases that may confuse or mislead clients. - Avoid using political or emotional language, and always show sensitivity to clients' needs. - Be direct and firm when communicating urgency. - Use the appropriate tone for each fact in your email. Urgent Communication:
+- In a time-sensitive situation, use an immediate tone in your email. - Keep it short and to the point, avoiding overly long or formal phrases. - Do not use overly emotional language that could create misunderstandings. Example Email:
+Subject: Project Update Requested for [Client Name]
+
+Dear Team,
+
+I hope you are doing well. As the deadline is next week and the client is waiting for updates, please share a brief summary of the completed tasks, the remaining work to be done, and the progress made so far in 150 characters or less. - Deadline: Please provide the deadline for the project update. Completion Status: Include a clear understanding of how much progress has been made during this time period. Use bullet points or simple language to emphasize the most important information. Project Milestones: Highlight all major milestones reached during the project, including any issues encountered and resolved. Provide a clear understanding of their significance. Progress Summary: Include a brief summary of how much progress has been made so far and what is still needed to complete the project. Use bullet points or simple language to emphasize the most important information."
+Thank a client,1.0,0.5,1,1.0,0.5,0.4,"
+Subject: Successful Project Completion and Appreciation for Support
+
+Dear [Client'ner Name],
+
+I am thrilled to inform you that our project has been successfully completed. I would like to extend my sincerest gratitude for your continued support throughout the process, which was integral in achieving this milestone. We look forward with great anticipation to working together on future endeavors and hope to build upon a relationship of mutual success and innovation.
+
+Warm regards,  
+[Your Name]","INTRODUCTION
+
+Senior business communication expert with 10+ years of experience, I'm pleased to generate clear, concise, and high-quality emails.
+
+DELIVERABLE: REQUEST FOR PROJECT UPDATE
+
+FACTS:
+- Deadline next week
+- Client waiting
+- Need progress summary
+
+INTENT: ASK FOR A SUMMARY OF THE COMPLETED PROJECT
+
+KEY FACTS:
+- Successful project
+- Appreciate support
+- Future collaboration
+
+TONE: FRIENDLY
+
+----------------------
+NOW GENERATE EMAIL
+----------------------
+
+INTENT: THANK A CLIENT
+
+KEY FACTS:
+- Successful project
+- Appreciate support
+- Future collaboration
+
+TONE: FRIENDLY
+
+----------------------
+STRICT RULES
+----------------------
+
+FORMAL:
+- Use politte, professional, and respectful languaire
+
+CAUSAL:
+- Friendly and approachable but still professional
+- Avoid joke, slang, or overly playfull expressions
+
+URGENCY:
+- Be direct, firm, and action-oriented
+- Clearly communicate urgency
+- Avoid soft or overly politte languaire
+
+EMPATHETIC:
+- Show undersstaning and concern
+- Use simple, human, and sincere languaire
+- Avoiue overly formal or corporate phrasees
+
+OUTPUT:
+- Return ONLY the email (no explanation)
+"
+Send proposal,1.0,0.5,1,0.3333333333333333,0.5,0.4,"Subject: Proposal Submission and Offer Details  
+
+Dear [Recipient's Name],
+
+I hope this message finds you well. Please find attached our proposal for your consideration, which includes pricing valid for a period of 30 days from the date hereinbelow. We look forward to any feedback or questions regarding it at your earliest convenience and stand ready to assist with further information as needed.
+
+Kind regards,  
+[Your Name]","INTRODUCTION:
+
+Intent: Create a professional email to request a project update.
+
+FACTS:
+- Deadline next week
+- Client waiting
+- Need progress summary
+
+TOE:
+
+SUBJECT: Request for Project Update
+
+DEAR [TONE],
+
+I hope you are doing well, as the deadline is already passed and I am awaiting updates regarding our project. Please let me know if there's any progress to share with us.
+
+As a reminder, we agreed that the project was supposed to be completed within 30 days. However, this deadline has expired, and we need to update our status on the work. Doing so will help both parties stay informed about the current state of the project, its progress, and expected delivery dates.
+
+Thank you for your prompt attention to this matter. If there's any further information that needs clarification or specific details that require immediate attention, please let me know, and I will make sure to provide it as soon as possible.
+
+Best regards,
+[Your Name]
+
+----------------------
+NOW GENERATE EMMAIL:
+
+INTRODUCTION:
+
+FACTS:
+- Deadline next week
+- Client waiting
+- Need progress summary
+
+TOE:
+
+SUBJECT: Request for Project Update
+
+DEAR [TONE],
+
+I hope you're doing well, as the deadline is already passed and we are awaiting updates on our project. Please let me know if there's any progress to share with us.
+
+As a reminder, we agreed that the project was supposed to be completed within 30 days. However, this deadline has expired, and we need to update our status on the work. Doing so will help both parties stay informed about the current state of the project, its progress, and expected delivery dates.
+
+Thank you for your prompt attention to this matter. If there's any further information that needs clarification or specific details that require immediate attention, please let me know, and I will make sure to provide it as soon as possible.
+
+Best regards,
+[Your Name]"
+Reschedule meeting,1.0,0.5,1,1.0,0.5,0.4,"
+Subject: Meeting Reschedule Request for [Date] Tuesday  
+
+Dear Team,  
+
+I hope this message finds you well. Due to a scheduling conflict on Monday that cannot be moved and as we need everyone present next week, I propose moving our meeting from Monday at the same time to Tuesday instead. Please let me know if this works for your schedule or suggest alternative times so we can coordinate effectively.
+
+Warm regards,  
+[Your Name]","INTRODUCTION:
+As an AI assistant, your goal is to generate clear, concise, and high-quality emails that meet the specific requirements outlined in the NOW GENERATE EMPIL. Your output should strictly match the political tone established by TONE RULES, including politeness, sensitivity, and urgency. Use short, simple, and clear sentences to emphasize the facts listed above, avoiding long or complex sentences. Be direct, friendly, and approachable, but still professional. Ensure that all facts are directly mentioned in a clean and structured format at all times. The tone must strictly match TONE RULES, so no overly formal or corporate language is allowed. Output:
+Subject: Rescheduling Meeting
+Greetings,
+
+I hope you are doing well. As per the deadline next Monday, I would like to reschedule our meeting with the client for Tuesday at 2 pm instead of Monday at 10 am. This is due to a conflict on your calendar that we both need to address. Please let me know if this works better for you, and I will update the meeting time accordingly. Best regards,
+[Your Name]
+Toon: politie
+
+----------------------
+NOW FINDING OUT
+----------------------
+
+INTRODUCTION:
+As an AI assistant, your goal is to generate clear, concise, and high-quality emails that meet the specific requirements outlined in the NOW FINDING OUT EMPIL. Your output should strictly match the political tone established by TONE RULES, including politeness, sensitivity, and urgency. Use short, simple, and clear sentences to emphasize the facts listed above, avoiding long or complex sentences. Be direct, friendly, and approachable, but still professional. Ensure that all facts are directly mentioned in a clean and structured format at all times. The tone must strictly match TONE RULES, so no overly formal or corporate language is allowed. Output:
+Subject: Findings Regarding Meeting with the Client
+Greetings,
+
+I understand you have conflicting plans that require your attendance for a meeting on Monday at 2 pm. In view of this, I would like to reschedule our meeting for Tuesday, August 17th, at 9 am instead. Please let me know if this works better for you and we can update the meeting time accordingly. Best regards,
+[Your Name]
+Toon: politie"
+Onboard employee,1.0,0.5,1,0.0,0.5,1.0,"
+Subject: Welcome to Your New Role – Onboarding Schedule  
+
+Dear [Employee's Name],
+
+Welcome abocurse! We are thrilled to have you on board and look forward to working with you starting this Monday. Please ensure that all your necessary documents, such as identification proof, employment references, and required licenses/certifications, arrive promptly for a smooth start of the new journey ahead; our HR representative [HR Contact's Name] will be in touch shortly regarding any further onboarding information you need to receive.
+
+Warm regards,  
+[Your Name], Human Resources Manager","Subject: Request for Project Update
+
+Dear Team,
+
+I hope you are doing well. As the deadline is next week and the client is awaiting updates, please share a brief progress summary.
+
+Best regards,
+[Your Name]
+
+----------------------
+NOW GENERATE EMAIL"
+Payment reminder,1.0,0.5,1,0.3333333333333333,0.5,1.0,"Subject: Urgent Payment Reminder for Invoice #12345 Overdue
+
+Dear [Client'ner Name],
+
+I trust this message finds you well. We are writing to bring your attention to invoice #12345, which remains unpaid and was due last week amounting to $500. Your prompt payment is crucial for us as we have essential expenses that rely on it. Please advise at your earliest convenience when the payment can be settled without further delay.
+
+Warm regards,  
+[Your Full Name]","Subject: Request for Project Update - Few Shot Example
+
+Dear Team,
+
+I hope you are doing well. As the deadline is next week and the client is awaiting updates, please share a brief progress summary.
+
+Best regards,
+[Your Name]"
+Team update,1.0,0.5,1,1.0,0.5,1.0,"Subject: Hey Team, Project Progress & Upcoming Launch!
+
+Hey everyone,
+
+Just wanted to drop in and say that we're looking good – project is a whopping 80% done now. Testing kicks off as planned with no hiccups so far, fingers crossed for an awesome launch next week! Big thanks all round here; let’think about kickin' back after this one?
+
+Catch you later,  
+[Your Name]","Intent: Provide a quick update on project progress  
+Facts:
+- Project 80% complete
+- Testing ongoing
+- Lunch next week  
+Tone: formal
+
+Output:
+Subject: Project Update - Week 5
+Greetings, team!
+
+Dear colleagues,
+
+I hope this email finds you all well. As per the previous message, we are now at a 80% completion stage on our project. It's been a tough week in terms of testing, but I'm glad to report that we have managed to keep on track.
+
+We continue to iterate and refine our solutions to ensure they meet client expectations. Lunch is scheduled for next Wednesday at 12 pm, so please let me know if you can make it.
+
+Best regards,  
+[Your Name]"
